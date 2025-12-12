@@ -23,24 +23,38 @@ find_package(Qt6 REQUIRED COMPONENTS Gui)
 include_directories(src)
 
 add_executable(${PROJECT_NAME}
-        src/main.cpp
-        src/main.h
-        src/settings.h
-        src/mainwindow.cpp
-	src/mainwindow.h
-	src/effects/effects.cpp
-	src/effects/effects.h
-	src/effects/lutloader.cpp
-	src/effects/lutloader.h
-	src/camera.h src/camera.cpp
 
-	src/utils/shaderloader.h
-	src/utils/aspectratiowidget/aspectratiowidget.hpp
-	src/effects/meshloader.h 
-	src/effects/meshloader.cpp
-        src/effects/particles.h src/effects/particles.cpp
-	
-	
+    src/main.cpp
+    src/realtime.cpp
+    src/mainwindow.cpp
+    src/settings.cpp
+    src/utils/scenefilereader.cpp
+    src/utils/sceneparser.cpp
+
+    src/shapes/cylinder.cpp
+    src/shapes/cone.cpp
+    src/shapes/sphere.cpp
+    src/shapes/cube.cpp
+
+    src/utils/debug.h
+    src/mainwindow.h
+    src/realtime.h
+    src/settings.h
+    src/utils/scenedata.h
+    src/utils/scenefilereader.h
+    src/utils/sceneparser.h
+    src/utils/shaderloader.h
+
+    src/utils/aspectratiowidget/aspectratiowidget.hpp
+    src/camera/camera.h src/camera/camera.cpp
+    src/shapes/cylinder.h
+    src/shapes/cone.h
+    src/shapes/sphere.h
+    src/shapes/cube.h
+    src/utils/lutloader.cpp
+    src/utils/lutloader.h
+    src/shapes/meshloader.h src/shapes/meshloader.cpp
+
 )
 
 add_subdirectory(glm)
@@ -61,12 +75,29 @@ qt6_add_resources(${PROJECT_NAME} "Resources"
     PREFIX
         "/"
     FILES
-        resources/shaders/phong.frag
-        resources/shaders/phong.vert
-        resources/shaders/texture.frag
-        resources/shaders/texture.vert
-	resources/shaders/particles.frag
-	resources/shaders/particles.vert
+        resources/shaders/phong/phong.frag
+        resources/shaders/phong/phong.vert
+        resources/shaders/texture/texture.frag
+        resources/shaders/texture/texture.vert
+        resources/shaders/particles/particles.frag
+        resources/shaders/particles/particles.vert
+        resources/shaders/skybox/skybox.frag
+        resources/shaders/skybox/skybox.vert
+
+	resources/images/sh_up.png
+	resources/images/sh_bk.png
+	resources/images/sh_dn.png
+	resources/images/sh_ft.png
+	resources/images/sh_lf.png
+	resources/images/sh_rt.png
+
+	resources/images/posx.jpg
+	resources/images/negx.jpg
+	resources/images/posy.jpg
+	resources/images/negy.jpg
+	resources/images/posz.jpg
+	resources/images/negz.jpg
+
 )
 
 if (WIN32)

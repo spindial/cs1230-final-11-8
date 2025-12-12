@@ -1,0 +1,958 @@
+{
+  "name": "Particle Zoo",
+  "globalData": {
+    "ambientCoeff": 0.2,
+    "diffuseCoeff": 0.5,
+    "specularCoeff": 0.3,
+    "transparentCoeff": 0
+  },
+  "cameraData": {
+    "position": [ 0, 2, 11 ],
+    "up": [ 0, 1, 0 ],
+    "heightAngle": 45,
+    "focus": [ 0.2, -2, 0 ]
+  },
+  "groups": [
+    {"name": "Ground",
+      "translate": [0,-2.45,0],
+      "rotate": [0,1,0,0],
+      "scale": [17,1,20],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [1,1,1],
+          "specular": [1,1,1],
+          "ambient": [0.2,0.8,0.2],
+          "shininess": 1
+        }
+      ]
+    },
+    {"name": "Tree on hill",
+      "translate": [-2.52, -0.58, 3.83],
+      "rotate": [0,1,0,0],
+      "scale": [0.5, 0.4, 0.5],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [1,1,1],
+          "specular": [1,1,1],
+          "ambient": [0.6, 0.2, 0.2],
+          "shininess": 1
+        }
+      ],
+      "groups": [ {"name": "ornaments",
+          "translate": [0,0,0],
+          "rotate": [0,1,0,0],
+          "scale": [1,1,1],
+          "primitives": [],
+          "groups": [
+            {
+              
+              "translate": [
+                -0.82,
+                2.06,
+                0
+              ],
+              "rotate": [0,1,0,0],
+              "scale": [0.3,0.3,0.3],
+              "primitives": [
+                {
+                  "type": "sphere",
+                  "diffuse": [1,0,0],
+                  "specular": [1,0,0],
+                  "ambient": [0.5,0.5,0.5],
+                  "shininess": 1
+                }
+              ],
+              "groups": [
+                {
+                  
+                  "translate": [
+                    5.29,
+                    0,
+                    -0.76
+                  ],
+                  "rotate": [0,1,0,0],
+                  "scale": [1,1,1],
+                  "primitives": [
+                    {
+                      "type": "sphere",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [1,0.5,1],
+                      "shininess": 1
+                      
+                    }
+                  ]
+                },
+                {
+                  
+                  "translate": [
+                    0,
+                    -5.47,
+                    1.1
+                  ],
+                  "rotate": [0,1,0,0],
+                  "scale": [1,1,1],
+                  "primitives": [
+                    {
+                      "type": "sphere",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [1,0,1],
+                      "shininess": 1
+                      
+                    }
+                  ]
+                },
+                {
+                  
+                  "translate": [
+                    2.02,
+                    -2.25,
+                    -2.67
+                  ],
+                  "rotate": [0,1,0,0],
+                  "scale": [1,1,1],
+                  "primitives": [
+                    {
+                      "type": "sphere",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [0,1,1],
+                      "shininess": 1
+                      
+                    }
+                  ]
+                },
+                {
+                  
+                  "translate": [
+                    5.36,
+                    -5.47,
+                    1.33
+                  ],
+                  "rotate": [0,1,0,0],
+                  "scale": [1,1,1],
+                  "primitives": [
+                    {
+                      "type": "sphere",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [0,0,1],
+                      "shininess": 1
+                      
+                    }
+                  ]
+                },
+                {
+                  
+                  "translate": [
+                    1.53,
+                    1.47,
+                    1.85
+                  ],
+                  "rotate": [0,1,0,0],
+                  "scale": [1,1,1],
+                  "primitives": [
+                    {
+                      "type": "sphere",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [
+                        0.5,
+                        1,
+                        0.5
+                      ],
+                      "shininess": 1
+                      
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {"name": "Star",
+          "translate": [0,1.74,0],
+          "rotate": [0,1,0,0],
+          "scale": [2, 3.5, 2],
+          "primitives": [
+            {
+              "type": "cone",
+              "diffuse": [0.5,0.7,0.5],
+              "specular": [1,1,1],
+              "ambient": [0.3, 0.7, 0.55],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "translate": [0, 0.18, 0],
+              "rotate": [0,1,0,0],
+              "scale": [1, 0.8, 1],
+              "primitives": [
+                {
+                  "type": "cone",
+                  "diffuse": [0.5,0.7,0.5],
+                  "specular": [1,1,1],
+                  "ambient": [0.3, 0.7, 0.55],
+                  "shininess": 1
+                  
+                }
+              ],
+              "groups": [
+                {
+                  "translate": [0, 0.23, 0],
+                  "rotate": [0,1,0,0],
+                  "scale": [0.9, 0.84, 0.9],
+                  "primitives": [
+                    {
+                      "type": "cone",
+                      "diffuse": [0.5,0.7,0.5],
+                      "specular": [1,1,1],
+                      "ambient": [0.3, 0.7, 0.55],
+                      "shininess": 1
+                    }
+                  ],
+                  "groups": [
+                    {
+                      "translate": [0,0.5,0],
+                      "rotate": [0,1,0,0],
+                      "scale": [0.2,0.2,0.2],
+                      "primitives": [
+                        {
+                          "type": "cone",
+                          "diffuse": [1,1,1],
+                          "specular": [1,1,1],
+                          "ambient": [1,0.9,0],
+                          "shininess": 1
+                          
+                        }
+                      ],
+                      "lights": [
+                        {
+                          "type": "spot",
+                          "color": [1,0.9,0.45],
+                          "attenuationCoeff": [0,0.8,0.05],
+                          "penumbra": 40,
+                          "angle": 50,
+                          "direction": [0,-1,0]
+                        }
+                      ],
+                      "groups": [
+                        {
+                          "translate": [0.15, 0, 0.15],
+                          "rotate": [0, 0, 1, -82],
+                          "scale": [1,1,1],
+                          "primitives": [
+                            {
+                              "type": "cone",
+                              "diffuse": [1,1,1],
+                              "specular": [1,1,1],
+                              "ambient": [1, 0.9, 0],
+                              "shininess": 1
+                              
+                            }
+                          ],
+                          "groups": [
+                            {
+                              "translate": [0, -0.34,0],
+                              "rotate": [0, 0, 1, -179],
+                              "scale": [1,1,1],
+                              "primitives": [
+                                {
+                                  "type": "cone",
+                                  "diffuse": [1,1,1],
+                                  "specular": [1,1,1],
+                                  "ambient": [1,0.9,0],
+                                  "shininess": 1
+                                  
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    { "name": "Fence",
+      "translate": [
+        -0.21,
+        -1.4,
+        -5.52
+      ],
+      "rotate": [0,1,0,0],
+      "scale": [ 0.11, 0.76, 0.11 ],
+      "primitives": [
+        {
+          "type": "cube",
+          "diffuse": [ 1, 1, 1 ],
+          "specular": [ 1, 1, 1 ],
+          "ambient": [ 0.5, 0.3, 0.3 ],
+          "shininess": 1
+        }
+      ],
+      "groups": [
+        {
+          "name": "Far tree",
+          "translate": [58,-0.34,60],
+          "rotate": [0,1,0,0],
+          "scale": [5,0.3,5],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [0.5,0.5,0.5],
+              "specular": [1,1,1],
+              "ambient": [0.5,0.3,0.3],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "translate": [0,5,0],
+              "rotate": [0,1,0,0],
+              "scale": [2.5,9.33,2.5],
+              "primitives": [
+                {
+                  "type": "cone",
+                  "diffuse": [0.5,0.7,0.5],
+                  "specular": [1,1,1],
+                  "ambient": [
+                    0.3,
+                    0.7,
+                    0.55
+                  ],
+                  "shininess": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tree",
+          "translate": [
+            -22,
+            -0.36,
+            0.03
+          ],
+          "rotate": [0,1,0,0],
+          "scale": [
+            5,
+            0.38,
+            5
+          ],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [
+                0.6,
+                0.2,
+                0.2
+              ],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "translate": [
+                0,
+                3.91,
+                0
+              ],
+              "rotate": [0,1,0,0],
+              "scale": [
+                2.5,
+                7,
+                2.5
+              ],
+              "primitives": [
+                {
+                  "type": "cone",
+                  "diffuse": [0.5,0.7,0.5],
+                  "specular": [1,1,1],
+                  "ambient": [
+                    0.3,
+                    0.7,
+                    0.55
+                  ],
+                  "shininess": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tree",
+          "translate": [
+            -11.08,
+            -0.28,
+            -1.53
+          ],
+          "rotate": [0,1,0,0],
+          "scale": [
+            5,
+            0.6,
+            5
+          ],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [
+                0.6,
+                0.2,
+                0.2
+              ],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "name": "\"leaves\"",
+              "translate": [
+                0,
+                2.55,
+                0
+              ],
+              "rotate": [0,1,0,0],
+              "scale": [
+                2.5,
+                4.32,
+                2.5
+              ],
+              "primitives": [
+                {
+                  "type": "cone",
+                  "diffuse": [0.5,0.7,0.5],
+                  "specular": [1,1,1],
+                  "ambient": [
+                    0.3,
+                    0.7,
+                    0.55
+                  ],
+                  "shininess": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fence parts",
+          "translate": [
+            14.09,
+            0,
+            -5.9
+          ],
+          "rotate": [0,1,0,0],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "primitives": [
+            {
+              "type": "cube",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [
+                0.5,
+                0.3,
+                0.3
+              ],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "translate": [
+                -4.98,
+                0,
+                -1.42
+              ],
+              "rotate": [
+                0,
+                -66,
+                0,
+                0
+              ],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "primitives": [
+                {
+                  "type": "cube",
+                  "diffuse": [1,1,1],
+                  "specular": [1,1,1],
+                  "ambient": [
+                    0.5,
+                    0.3,
+                    0.3
+                  ],
+                  "shininess": 1
+                }
+              ],
+              "groups": []
+            },
+            {
+              "translate": [
+                9.99,
+                0,
+                2.5
+              ],
+              "rotate": [0,1,0,0],
+              "scale": [
+                1,
+                1,
+                1
+              ],
+              "primitives": [
+                {
+                  "type": "cube",
+                  "diffuse": [1,1,1],
+                  "specular": [1,1,1],
+                  "ambient": [
+                    0.5,
+                    0.3,
+                    0.3
+                  ],
+                  "shininess": 1
+                }
+              ],
+              "groups": [
+                {
+                  "name": "angle",
+                  "translate": [ -5.41, 0, -1.1],
+                  "rotate": [0.05, 1, 0.1, -20 ],
+                  "scale": [13.86, 0.15, 1 ],
+                  "primitives": [
+                    {
+                      "type": "cube",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [0.5,0.3,0.3],
+                      "shininess": 1
+                    }
+                  ]
+                },
+                {
+                  "translate": [10,0,5],
+                  "rotate": [0,1,0,0],
+                  "scale": [1,1,1],
+                  "primitives": [
+                    {
+                      "type": "cube",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [0.5, 0.3, 0.3 ],
+                      "shininess": 1
+                    }
+                  ],
+                  "groups": [
+                    {
+                      "translate": [10, -0.1, 2.5],
+                      "rotate": [0,1,0,0],
+                      "scale": [1,1,1],
+                      "primitives": [
+                        {
+                          "type": "cube",
+                          "diffuse": [1,1,1],
+                          "specular": [1,1,1],
+                          "ambient": [
+                            0.5,
+                            0.3,
+                            0.3
+                          ],
+                          "shininess": 1
+                        }
+                      ],
+                      "groups": [
+                        {
+                          "translate": [
+                            5,
+                            0,
+                            2.5
+                          ],
+                          "rotate": [0,1,0,0],
+                          "scale": [1,1,1],
+                          "primitives": [
+                            {
+                              "type": "cube",
+                              "diffuse": [1,1,1],
+                              "specular": [1,1,1],
+                              "ambient": [
+                                0.5,
+                                0.3,
+                                0.3
+                              ],
+                              "shininess": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "another angle",
+                      "translate": [
+                        -4.48,
+                        0.13,
+                        -2.49
+                      ],
+                      "rotate": [
+                        0,
+                        1,
+                        0,
+                        -27
+                      ],
+                      "scale": [
+                        13.86,
+                        0.15,
+                        1
+                      ],
+                      "primitives": [
+                        {
+                          "type": "cube",
+                          "diffuse": [1,1,1],
+                          "specular": [1,1,1],
+                          "ambient": [
+                            0.5,
+                            0.3,
+                            0.3
+                          ],
+                          "shininess": 1
+                        }
+                      ],
+                      "groups": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {"name": "Animals",
+      "translate": [0, 0.5, 0],
+      "rotate": [0,1,0,0],
+      "scale": [1,1,1],
+      "primitives": [],
+      "groups": [
+        {
+          "name": "bnuy",
+          "translate": [3.83,-2.15,3.46],
+          "rotate": [0,1,0,0],
+          "scale": [4.5,4.5,4.5],
+          "primitives": [
+            {
+              "type": "mesh",
+              "meshFile": "scenefile/bunny.obj",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.7,0.7,0.7],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "cat",
+          "translate": [1.82,-1.97,5.27 ],
+          "rotate": [0,1,0,0],
+          "scale": [0.0025, 0.0025, 0.0025],
+          "primitives": [
+            {
+              "type": "mesh",
+              "meshFile": "scenefile/cat.obj",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.51, 0.25,0],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "goat",
+          "translate": [0.18,-1.67,0],
+          "rotate": [0,1,0,-42],
+          "scale": [0.0025, 0.0025, 0.0025],
+          "primitives": [
+            {
+              "type": "mesh",
+              "meshFile": "scenefile/goat.obj",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [1,1,1],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "deer",
+          "translate": [-2.86,-2.29,-3.95],
+          "rotate": [0,1,0,17],
+          "scale": [0.002, 0.002, 0.002],
+          "primitives": [
+            {
+              "type": "mesh",
+              "meshFile": "scenefile/deer.obj",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [
+                0.77,
+                0.55,
+                0.43
+              ],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "Cow",
+          "translate": [2.7,-1.96,0],
+          "rotate": [0,1,0,42],
+          "scale": [0.002, 0.002, 0.002],
+          "primitives": [
+            {
+              "type": "mesh",
+              "meshFile": "scenefile/cow.obj",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.16,0.1,0.06],
+              "shininess": 1
+            }
+          ]
+        }
+      ]
+    },
+    {"name": "Light",
+      "translate": [0,0,0],
+      "rotate": [0,0,0,0],
+      "scale": [0,0,0],
+      "lights": [
+        {
+          "type": "directional",
+          "color": [0.8,0.8,0.8],
+          "direction": [-1,-1,-1]
+        }
+      ],
+      "groups": [
+        {
+          "translate": [0,0,10],
+          "rotate": [0,1,0,0],
+          "scale": [1,1,1],
+          "lights": [
+            {
+              "type": "directional",
+              "color": [0.8,0.8,0.8],
+              "direction": [1,-1,1]
+            }
+          ]
+        }
+      ]
+    },
+    {"name": "Cylinder -1.6, -1, 2.7",
+      "translate": [-1.6,-1.1,2.7],
+      "rotate": [0,1,0,0],
+      "scale": [4.75,0.1,5],
+      "primitives": [
+        {
+          "type": "cylinder",
+          "diffuse": [1,1,1],
+          "specular": [1,1,1],
+          "ambient": [0.2,0.65,0.2],
+          "shininess": 1
+        }
+      ],
+      "groups": [
+        {
+          "name": "largest",
+          "translate": [0.41,-7, -0.46],
+          "rotate": [0,1,0,0],
+          "scale": [2.7,1,2.88],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.2,0.8,0.2],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "name": "acutal largest",
+              "translate": [
+                -0.01,
+                -1,
+                -0.02
+              ],
+              "rotate": [0,1,0,0],
+              "scale": [1.04,1,1.07],
+              "primitives": [
+                {
+                  "type": "cylinder",
+                  "diffuse": [1,1,1],
+                  "specular": [1,1,1],
+                  "ambient": [0.2,0.8,0.2],
+                  "shininess": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "e e sma",
+          "translate": [0,3,0.07],
+          "rotate": [0,1,0,0],
+          "scale": [0.7,1,0.7],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.2,0.55,0.2],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "even smaller",
+          "translate": [0,2,0.05],
+          "rotate": [0,1,0,0],
+          "scale": [0.8,1,0.8],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.2,0.63,0.2],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "smaller",
+          "translate": [0,1,0.02],
+          "rotate": [0,1,0,0],
+          "scale": [0.9,1,0.9],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.2,0.65,0.2],
+              "shininess": 1
+            }
+          ]
+        },
+        {
+          "name": "Large Cylinder",
+          "translate": [0.02,-1,-0.185],
+          "rotate": [0,1,0,0],
+          "scale": [1.25,1,1.5],
+          "primitives": [
+            {
+              "type": "cylinder",
+              "diffuse": [1,1,1],
+              "specular": [1,1,1],
+              "ambient": [0.2,0.67,0.2],
+              "shininess": 1
+            }
+          ],
+          "groups": [
+            {
+              "translate": [0.27,-3,0],
+              "rotate": [0,1,0,0],
+              "scale": [
+                1.76,
+                1,
+                1.34
+              ],
+              "primitives": [
+                {
+                  "type": "cylinder",
+                  "diffuse": [1,1,1],
+                  "specular": [1,1,1],
+                  "ambient": [0.2,0.67,0.2],
+                  "shininess": 1
+                }
+              ],
+              "groups": [
+                {
+                  "translate": [0.01,-2,0],
+                  "rotate": [0,1,0,0],
+                  "scale": [1.08,1,1.09],
+                  "primitives": [
+                    {
+                      "type": "cylinder",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [0.2,0.69,0.2],
+                      "shininess": 1
+                    }
+                  ]
+                },
+                {
+                  "translate": [0,-1,0],
+                   "rotate": [0,1,0,0],
+                  "scale": [1.03,1,1.05],
+                  "primitives": [
+                    {
+                      "type": "cylinder",
+                      "diffuse": [1,1,1],
+                      "specular": [1,1,1],
+                      "ambient": [0.2,0.68,0.2],
+                      "shininess": 1
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Larger",
+              "translate": [0,-2,0],
+              "rotate": [0,1,0,0],
+              "scale": [1.1,1,1.1],
+              "primitives": [
+                {
+                  "type": "cylinder",
+                  "diffuse": [1,1,1],
+                  "specular": [1,1,1],
+                  "ambient": [0.2,0.7,0.2],
+                  "shininess": 1
+                }
+              ]
+            },
+            {
+              "name": "Larger Cylinder",
+              "translate": [0, -1, 0],
+              "rotate": [0,1,0,0],
+              "scale": [1.0375,1,1.05],
+              "primitives": [
+                {
+                  "type": "cylinder",
+                  "diffuse": [1,1,1],
+                  "specular": [1,1,1],
+                  "ambient": [0.2,0.65,0.2],
+                  "shininess": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

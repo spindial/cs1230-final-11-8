@@ -24,67 +24,22 @@ void MainWindow::initialize() {
     QFont font;
     font.setPointSize(12);
     font.setBold(true);
-    QLabel *tesselation_label = new QLabel(); // Parameters label
-    tesselation_label->setText("Tesselation");
-    tesselation_label->setFont(font);
-    // QLabel *camera_label = new QLabel(); // Camera label
-    // camera_label->setText("Camera");
-    // camera_label->setFont(font);
 
-    QLabel *ec_label = new QLabel(); // Effects label
-    ec_label->setText("Effects");
-    ec_label->setFont(font);
-    QLabel *param1_label = new QLabel(); // Parameter 1 label
-    param1_label->setText("Parameter 1:");
-    QLabel *param2_label = new QLabel(); // Parameter 2 label
-    param2_label->setText("Parameter 2:");
+    // QLabel *season_label = new QLabel();
+    // season_label->setText("Season");
+    // season_label->setFont(font);
+
+    QLabel *weather_label = new QLabel();
+    weather_label->setText("Weather");
+    weather_label->setFont(font);
+
+    QLabel *fx_label = new QLabel();
+    fx_label->setText("Effects");
+    fx_label->setFont(font);
 
     // Create file uploader for scene file
     uploadFile = new QPushButton();
     uploadFile->setText(QStringLiteral("Upload Scene File"));
-
-    saveImage = new QPushButton();
-    saveImage->setText(QStringLiteral("Save Image"));
-
-    // Creates the boxes containing the parameter sliders and number boxes
-    QGroupBox *p1Layout = new QGroupBox(); // horizonal slider 1 alignment
-    QHBoxLayout *l1 = new QHBoxLayout();
-    QGroupBox *p2Layout = new QGroupBox(); // horizonal slider 2 alignment
-    QHBoxLayout *l2 = new QHBoxLayout();
-
-    // Create slider controls to control parameters
-    p1Slider = new QSlider(Qt::Orientation::Horizontal); // Parameter 1 slider
-    p1Slider->setTickInterval(1);
-    p1Slider->setMinimum(1);
-    p1Slider->setMaximum(25);
-    p1Slider->setValue(1);
-
-    p1Box = new QSpinBox();
-    p1Box->setMinimum(1);
-    p1Box->setMaximum(25);
-    p1Box->setSingleStep(1);
-    p1Box->setValue(1);
-
-    p2Slider = new QSlider(Qt::Orientation::Horizontal); // Parameter 2 slider
-    p2Slider->setTickInterval(1);
-    p2Slider->setMinimum(1);
-    p2Slider->setMaximum(25);
-    p2Slider->setValue(1);
-
-    p2Box = new QSpinBox();
-    p2Box->setMinimum(1);
-    p2Box->setMaximum(25);
-    p2Box->setSingleStep(1);
-    p2Box->setValue(1);
-
-    // Adds the slider and number box to the parameter layouts
-    l1->addWidget(p1Slider);
-    l1->addWidget(p1Box);
-    p1Layout->setLayout(l1);
-
-    l2->addWidget(p2Slider);
-    l2->addWidget(p2Box);
-    p2Layout->setLayout(l2);
 
     // Extra Credit:
     ec1 = new QCheckBox();
@@ -107,17 +62,32 @@ void MainWindow::initialize() {
     ec5->setText(QStringLiteral("Camera Orbit"));
     ec5->setChecked(false);
 
-    vLayout->addWidget(uploadFile);
-    vLayout->addWidget(saveImage);
-    vLayout->addWidget(tesselation_label);
-    vLayout->addWidget(param1_label);
-    vLayout->addWidget(p1Layout);
-    vLayout->addWidget(param2_label);
-    vLayout->addWidget(p2Layout);
-    // vLayout->addWidget(camera_label);
+    rainBox = new QCheckBox();
+    rainBox->setText(QStringLiteral("Rainy"));
+    rainBox->setChecked(false);
 
-    // Extra Credit:
-    vLayout->addWidget(ec_label);
+    mistBox = new QCheckBox();
+    mistBox->setText(QStringLiteral("Misty"));
+    mistBox->setChecked(false);
+
+    snowBox = new QCheckBox();
+    snowBox->setText(QStringLiteral("Snowy"));
+    snowBox->setChecked(false);
+
+    confBox = new QCheckBox();
+    confBox->setText(QStringLiteral("Confetti"));
+    confBox->setChecked(false);
+
+    vLayout->addWidget(uploadFile);
+
+    // vLayout->addWidget(season_label);
+    vLayout->addWidget(weather_label);
+    vLayout->addWidget(rainBox);
+    vLayout->addWidget(mistBox);
+    vLayout->addWidget(snowBox);
+    vLayout->addWidget(confBox);
+
+    vLayout->addWidget(fx_label);
     vLayout->addWidget(ec1);
     vLayout->addWidget(ec4);
     vLayout->addWidget(ec2);
@@ -125,10 +95,6 @@ void MainWindow::initialize() {
     vLayout->addWidget(ec5);
 
     connectUIElements();
-
-    // Set default values of 5 for tesselation parameters
-    onValChangeP1(5);
-    onValChangeP2(5);
 }
 
 void MainWindow::finish() {
@@ -137,43 +103,29 @@ void MainWindow::finish() {
 }
 
 void MainWindow::connectUIElements() {
-    // From old Project 6
-    //connectPerPixelFilter();
-    //connectKernelBasedFilter();
     connectUploadFile();
-    connectSaveImage();
-    connectParam1();
-    connectParam2();
-    connectExtraCredit();
+    connectEffects();
 }
 
 void MainWindow::connectUploadFile() {
     connect(uploadFile, &QPushButton::clicked, this, &MainWindow::onUploadFile);
 }
 
-void MainWindow::connectSaveImage() {
-    connect(saveImage, &QPushButton::clicked, this, &MainWindow::onSaveImage);
-}
 
-void MainWindow::connectParam1() {
-    connect(p1Slider, &QSlider::valueChanged, this, &MainWindow::onValChangeP1);
-    connect(p1Box, static_cast<void(QSpinBox::*)(int)>(&QSpinBox::valueChanged),
-            this, &MainWindow::onValChangeP1);
-}
-
-void MainWindow::connectParam2() {
-    connect(p2Slider, &QSlider::valueChanged, this, &MainWindow::onValChangeP2);
-    connect(p2Box, static_cast<void(QSpinBox::*)(int)>(&QSpinBox::valueChanged),
-            this, &MainWindow::onValChangeP2);
-}
-
-void MainWindow::connectExtraCredit() {
+void MainWindow::connectEffects() {
     connect(ec1, &QCheckBox::clicked, this, &MainWindow::onInverse);
     connect(ec2, &QCheckBox::clicked, this, &MainWindow::onColourGrade);
     connect(ec3, &QCheckBox::clicked, this, &MainWindow::onParticles);
     connect(ec4, &QCheckBox::clicked, this, &MainWindow::onApplyColorFilter);
     connect(ec5, &QCheckBox::clicked, this, &MainWindow::onOrbit);
+
+    connect(rainBox, &QCheckBox::clicked, this, &MainWindow::onRain);
+    connect(mistBox, &QCheckBox::clicked, this, &MainWindow::onMist);
+    connect(snowBox, &QCheckBox::clicked, this, &MainWindow::onSnow);
+    connect(confBox, &QCheckBox::clicked, this, &MainWindow::onConf);
+
 }
+
 
 void MainWindow::onUploadFile() {
     // Get abs path of scene file
@@ -194,45 +146,30 @@ void MainWindow::onUploadFile() {
 
     std::cout << "Loaded scenefile: \"" << configFilePath.toStdString() << "\"." << std::endl;
 
-    realtime->sceneChanged();
+    realtime->uploadScene();
 }
 
-void MainWindow::onSaveImage() {
-    if (settings.sceneFilePath.empty()) {
-        std::cout << "No scene file loaded." << std::endl;
-        return;
-    }
-    std::string sceneName = settings.sceneFilePath.substr(0, settings.sceneFilePath.find_last_of("."));
-    sceneName = sceneName.substr(sceneName.find_last_of("/")+1);
-    QString filePath = QFileDialog::getSaveFileName(this, tr("Save Image"),
-                                                    QDir::currentPath()
-                                                        .append(QDir::separator())
-                                                        .append("student_outputs")
-                                                        .append(QDir::separator())
-                                                        .append("realtime")
-                                                        .append(QDir::separator())
-                                                        .append("required")
-                                                        .append(QDir::separator())
-                                                        .append(sceneName), tr("Image Files (*.png)"));
-    std::cout << "Saving image to: \"" << filePath.toStdString() << "\"." << std::endl;
-    realtime->saveViewportImage(filePath.toStdString());
-}
 
-void MainWindow::onValChangeP1(int newValue) {
-    p1Slider->setValue(newValue);
-    p1Box->setValue(newValue);
-    settings.shapeParameter1 = p1Slider->value();
+void MainWindow::onRain() {
+    settings.rain = !settings.rain;
     realtime->settingsChanged();
 }
 
-void MainWindow::onValChangeP2(int newValue) {
-    p2Slider->setValue(newValue);
-    p2Box->setValue(newValue);
-    settings.shapeParameter2 = p2Slider->value();
+void MainWindow::onMist() {
+    settings.mist = !settings.mist;
     realtime->settingsChanged();
 }
 
-// Effects:
+void MainWindow::onSnow() {
+    settings.snow = !settings.snow;
+    realtime->settingsChanged();
+}
+
+void MainWindow::onConf() {
+    settings.conf = !settings.conf;
+    realtime->settingsChanged();
+}
+
 
 void MainWindow::onInverse() {
     settings.inverse = !settings.inverse;
@@ -267,7 +204,7 @@ void MainWindow::onParticles() {
     realtime->settingsChanged();
 }
 
-// void MainWindow::onOrbit() {
-//     settings.orbit = !settings.orbit;
-//     realtime->settingsChanged();
-// }
+void MainWindow::onOrbit() {
+    settings.orbit = !settings.orbit;
+    realtime->settingsChanged();
+}

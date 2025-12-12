@@ -1,11 +1,25 @@
 <RCC>
   <qresource prefix="/">
-    <file alias="resources/shaders/phong.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/phong.frag</file>
-    <file alias="resources/shaders/phong.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/phong.vert</file>
-    <file alias="resources/shaders/texture.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/texture.frag</file>
-    <file alias="resources/shaders/texture.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/texture.vert</file>
-    <file alias="resources/shaders/particles.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/particles.frag</file>
-    <file alias="resources/shaders/particles.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/particles.vert</file>
+    <file alias="resources/shaders/phong/phong.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/phong/phong.frag</file>
+    <file alias="resources/shaders/phong/phong.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/phong/phong.vert</file>
+    <file alias="resources/shaders/texture/texture.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/texture/texture.frag</file>
+    <file alias="resources/shaders/texture/texture.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/texture/texture.vert</file>
+    <file alias="resources/shaders/particles/particles.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/particles/particles.frag</file>
+    <file alias="resources/shaders/particles/particles.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/particles/particles.vert</file>
+    <file alias="resources/shaders/skybox/skybox.frag">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/skybox/skybox.frag</file>
+    <file alias="resources/shaders/skybox/skybox.vert">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/shaders/skybox/skybox.vert</file>
+    <file alias="resources/images/sh_up.png">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/sh_up.png</file>
+    <file alias="resources/images/sh_bk.png">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/sh_bk.png</file>
+    <file alias="resources/images/sh_dn.png">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/sh_dn.png</file>
+    <file alias="resources/images/sh_ft.png">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/sh_ft.png</file>
+    <file alias="resources/images/sh_lf.png">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/sh_lf.png</file>
+    <file alias="resources/images/sh_rt.png">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/sh_rt.png</file>
+    <file alias="resources/images/posx.jpg">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/posx.jpg</file>
+    <file alias="resources/images/negx.jpg">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/negx.jpg</file>
+    <file alias="resources/images/posy.jpg">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/posy.jpg</file>
+    <file alias="resources/images/negy.jpg">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/negy.jpg</file>
+    <file alias="resources/images/posz.jpg">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/posz.jpg</file>
+    <file alias="resources/images/negz.jpg">/Users/cathyrong/Desktop/cs1230/cs1230-final-11-8/resources/images/negz.jpg</file>
   </qresource>
 </RCC>
 
